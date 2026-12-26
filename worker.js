@@ -28,7 +28,7 @@ h1{font-size:clamp(1.65rem,4.2vw,2.2rem);line-height:1.2;letter-spacing:-.035em;
 .service{display:flex;align-items:center;gap:15px;min-height:76px;padding:14px 4px}.service+.service{border-top:1px solid var(--line)}.service svg{width:25px;height:25px;stroke:var(--accent);fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:none}.service span{font-weight:550}
 .cards{display:grid;gap:14px}.platform{display:grid;grid-template-columns:82px 1fr;gap:16px;align-items:center;padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:16px}
 .platform-logo{width:82px;height:82px;object-fit:contain;border-radius:12px;background:#0E1722;display:grid;place-content:center;text-align:center;border:1px dashed #53657a;font-size:.72rem;color:var(--muted);padding:8px}.platform-logo img{width:100%;height:100%;object-fit:contain;border-radius:10px;display:block}.platform h2{font-size:1.18rem;line-height:1.25;margin:0 0 5px;letter-spacing:-.02em}.platform p{font-size:.94rem}.launch-link{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;color:var(--accent);font-size:.94rem;text-underline-offset:3px;font-weight:600}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}.pending{display:block;color:var(--muted);margin-top:10px;font-size:.8rem}.draft-note{font-size:.85rem;margin-top:16px;color:var(--muted)}
-.contact-panel{padding:22px}.contact-panel p+p{margin-top:10px}
+.contact-panel{padding:22px}.contact-panel p+p{margin-top:10px}.contact-number{margin-top:12px;color:var(--muted)}.contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.contact-action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 15px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--accent);font-weight:600;text-decoration:none}.contact-action:hover,.contact-action:focus-visible{background:var(--selected);text-decoration:underline}
 footer{border-top:1px solid var(--line);width:100%;padding:18px 16px 20px;text-align:center;font-size:.84rem;color:var(--muted)}
 @media(max-width:360px){.platform{grid-template-columns:66px 1fr;gap:12px;padding:14px}.platform-logo{width:66px;height:66px}}
 @media(min-width:760px){header{padding-top:26px;padding-bottom:26px}nav{top:88px}.view-home{padding-bottom:72px}.hero-logo{width:min(34vw,310px)}}
@@ -69,7 +69,7 @@ footer{border-top:1px solid var(--line);width:100%;padding:18px 16px 20px;text-a
 </section>
 <section id="contact" class="view" aria-labelledby="contact-heading" hidden>
 <h1 id="contact-heading" tabindex="-1">Contact 3Z</h1>
-<div class="panel contact-panel"><p>Technology service inquiries</p><a class="launch-link" href="mailto:eric@go3z.com">eric@go3z.com</a></div>
+<div class="panel contact-panel"><p>Technology service inquiries</p><a class="launch-link" href="mailto:eric@go3z.com">eric@go3z.com</a><p class="contact-number">(256) 585-5689</p><div class="contact-actions"><a class="contact-action" href="tel:+12565855689">Call</a><a class="contact-action" href="sms:+12565855689">Text</a><a class="contact-action" href="https://www.facebook.com/share/196tKJN3XB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook<span class="sr-only"> (opens in a new tab)</span></a></div></div>
 </section>
 </main>
 <footer>Built by 3Z © 2027</footer>
