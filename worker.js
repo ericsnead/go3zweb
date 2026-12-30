@@ -95,8 +95,7 @@ ${isServicesPage ? `<main id="content" class="service-page">
 <p>Technology service inquiries</p>
 <form class="contact-form" action="https://formspree.io/f/mvkrlepp" method="POST">
 <label>Your name<input type="text" name="name" autocomplete="name" maxlength="120" required></label>
-<label>Your email<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
-<label>Your phone (optional)<input type="tel" name="phone" autocomplete="tel" maxlength="40"></label>
+<label>Phone or email<input type="text" name="contact" maxlength="254" required></label>
 <label>How can we help?<textarea name="message" rows="5" maxlength="5000" required></textarea></label>
 <input type="text" name="_gotcha" hidden tabindex="-1" autocomplete="off" aria-hidden="true">
 <p class="form-note">Your message is sent privately through Formspree. Please do not include passwords or other sensitive information.</p>
