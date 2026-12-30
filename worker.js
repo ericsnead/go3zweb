@@ -26,6 +26,7 @@ main{width:min(100%,740px);margin:0 auto;padding:clamp(22px,5vw,44px) clamp(20px
 .view{width:100%}.view-home{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center;padding:18px 0 48px}
 .hero-logo{width:min(65vw,270px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:contain;display:block;margin:0 auto 28px}
 h1{font-size:clamp(1.65rem,4.2vw,2.2rem);line-height:1.2;letter-spacing:-.035em;font-weight:650;margin:0 0 22px}.view-home h1{margin:0 0 10px;font-size:clamp(2rem,5vw,2.65rem)}p{margin:0;color:var(--muted);line-height:1.6}.tagline{font-size:clamp(1rem,3vw,1.1rem);letter-spacing:.01em}
+.home-intro{width:100%;max-width:600px;margin:0 auto 24px}.home-intro h2{font-size:clamp(1.15rem,3.5vw,1.4rem);font-weight:600;margin:0 0 12px;color:var(--accent)}.home-service-summaries{display:grid;gap:14px;margin-top:24px}.home-service-summaries section{border-top:1px solid var(--line);padding-top:14px}.home-service-summaries h3{font-size:1.08rem;margin:0 0 5px;color:var(--ink)}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:8px 18px}
 .service{display:flex;align-items:center;gap:15px;min-height:76px;padding:14px 4px}.service+.service{border-top:1px solid var(--line)}.service svg{width:25px;height:25px;stroke:var(--accent);fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:none}.service span{font-weight:550}
 .cards{display:grid;gap:14px}.platform{display:grid;grid-template-columns:82px 1fr;gap:16px;align-items:center;padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:16px}
@@ -80,6 +81,15 @@ ${isServicesPage ? `<main id="content" class="service-page">
 <section id="home" class="view view-home" aria-labelledby="home-heading">
 <img class="hero-logo" src="${brandLogo}" alt="3Z globe logo">
 <h1 id="home-heading" tabindex="-1">3Z Services</h1>
+<div class="home-intro">
+<h2>Manifesting Foundation</h2>
+<p>Providing website development, custom software solutions, and technology support for individuals and businesses in Huntsville, Alabama, and beyond.</p>
+<div class="home-service-summaries">
+<section><h3>Website Development</h3><p>Modern, mobile-friendly websites built around your needs.</p></section>
+<section><h3>Software Solutions</h3><p>Custom applications designed to solve real-world problems.</p></section>
+<section><h3>Technology Support</h3><p>Practical computer, networking, and technology solutions for homes and businesses.</p></section>
+</div>
+</div>
 <p class="tagline">Many Paths, One Foundation</p>
 </section>
 <section id="platforms" class="view" aria-labelledby="platforms-heading" hidden>
