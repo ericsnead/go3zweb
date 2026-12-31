@@ -119,7 +119,7 @@ ${isSupportPage ? `<main id="content" class="service-page">
   <section id="technology-support" class="panel" aria-labelledby="support-heading">
     <h2 id="support-heading"><a class="service-heading-link" href="/technology-support/">Technology Support</a></h2>
     <p>Tell us what’s getting in the way with the technology you use. We’ll talk through what you’re seeing, what you’ve already tried, and what help makes sense.</p>
-    <a class="launch-link" href="/technology-support/">See recent project</a>
+    <a class="launch-link" href="/technology-support/">See recent projects</a>
   </section>
 
   <p class="next-step">To discuss a project, choose Contact from the menu.</p>
