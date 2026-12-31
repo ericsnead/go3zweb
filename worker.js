@@ -31,6 +31,7 @@ main:has(.view-home:not([hidden])){padding-top:0;padding-bottom:12px;flex:0 0 au
 .hero-logo{width:min(65vw,270px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:contain;display:block;margin:0 auto 28px}
 h1{font-size:clamp(1.65rem,4.2vw,2.2rem);line-height:1.2;letter-spacing:-.035em;font-weight:650;margin:0 0 22px}.view-home h1{margin:0 0 10px;font-size:clamp(2rem,5vw,2.65rem)}p{margin:0;color:var(--muted);line-height:1.6}.tagline{font-size:clamp(1rem,3vw,1.1rem);letter-spacing:.01em}
 .home-intro{width:100%;max-width:600px;margin:0 auto 8px}.home-intro h2{font-size:clamp(1.15rem,3.5vw,1.4rem);font-weight:600;margin:0 0 12px;color:var(--accent)}.home-service-summaries{display:grid;gap:14px;margin-top:24px}.home-service-summaries section{border-top:1px solid var(--line);padding-top:14px}.home-service-summaries h3{font-size:1.08rem;margin:0 0 5px;color:var(--ink)}
+.home-experience{text-align:left;margin:20px 0 0}.home-experience h3{font-size:1.25rem;line-height:1.3;margin:0 0 14px;color:var(--ink)}.home-experience h4{font-size:1rem;margin:18px 0 8px;color:var(--ink)}.home-experience p+p{margin-top:12px}.home-experience ul{margin:0 0 16px;padding-left:22px;color:var(--muted);line-height:1.6}.home-experience li+li{margin-top:5px}.experience-link{color:var(--accent);text-underline-offset:3px}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:8px 18px}
 .service{display:flex;align-items:center;gap:15px;min-height:76px;padding:14px 4px}.service+.service{border-top:1px solid var(--line)}.service svg{width:25px;height:25px;stroke:var(--accent);fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:none}.service span{font-weight:550}
 .cards{display:grid;gap:14px}.platform{display:grid;grid-template-columns:82px 1fr;gap:16px;align-items:center;padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:16px}
@@ -130,7 +131,23 @@ ${isSupportPage ? `<main id="content" class="service-page support-page">
 <h1 id="home-heading" tabindex="-1">3Z Services</h1>
 <div class="home-intro">
 <h2>Many Paths, One Foundation</h2>
-<p>Providing website development, custom software solutions, and technology support for individuals and businesses in Huntsville, Alabama, and beyond.</p>
+<section class="home-experience" aria-labelledby="experience-heading">
+<h3 id="experience-heading">Experience Behind 3Z Services</h3>
+<p>3Z Services is built on a foundation of hands-on technical experience and years of technology business ownership.</p>
+<p>Our founder established ELS Computers in 2001 and operated the company until 2018, building a nationwide field service network of approximately 50 independent technicians.</p>
+<h4>Our professional background includes:</h4>
+<ul>
+<li>Residential and commercial computer support</li>
+<li>Enterprise desktop support and hardware deployments</li>
+<li>Dell warranty field service through Unisys</li>
+<li>Network infrastructure and structured cabling</li>
+<li>Nationwide technical service coordination</li>
+<li>Previously earned CompTIA A+, Microsoft MCP, and Dell DCSE certifications</li>
+</ul>
+<p>Today, 3Z Services brings that experience together with modern software development, website design, AI solutions, and technology support.</p>
+<p>Serving North Alabama, South Central Tennessee, and remote clients.</p>
+<p><a href="https://go3z.com" class="experience-link">3Z Services</a></p>
+</section>
 <div class="home-service-summaries">
 <section><h3>Website Development</h3><p>Modern, mobile-friendly websites built around your needs.</p></section>
 <section><h3>Software Solutions</h3><p>Custom applications and local and cloud-based AI solutions designed to solve real-world problems.</p></section>
