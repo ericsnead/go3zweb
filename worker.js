@@ -127,7 +127,6 @@ ${isSupportPage ? `<main id="content" class="service-page support-page">
   <p class="next-step">To discuss a project, choose Contact from the menu.</p>
 </main>` : `<main id="content">
 <section id="home" class="view view-home" aria-labelledby="home-heading">
-<img class="hero-logo" src="${brandLogo}" alt="3Z globe logo">
 <h1 id="home-heading" tabindex="-1">3Z Services</h1>
 <div class="home-intro">
 <h2>Many Paths, One Foundation</h2>
