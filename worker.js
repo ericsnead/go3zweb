@@ -26,7 +26,7 @@ header{position:relative;z-index:10;width:100%;max-width:1100px;margin:0 auto;pa
 nav{position:absolute;top:76px;left:clamp(20px,5vw,40px);width:min(340px,calc(100vw - 40px));padding:8px;display:grid;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 40px #0008}
 nav a{color:var(--ink);text-decoration:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:13px 16px;border-radius:9px;font-size:1rem;font-weight:550}nav a svg{width:16px;height:16px;stroke:var(--muted);fill:none;stroke-width:1.6}nav a[aria-current=page]{background:var(--selected);color:#fff}nav a:hover{background:var(--selected)}
 main{width:min(100%,740px);margin:0 auto;padding:clamp(22px,5vw,44px) clamp(20px,5vw,40px) 48px;flex:1;display:flex;flex-direction:column}
-.view{width:100%}.view-home{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center;padding:18px 0 48px}
+.view{width:100%}.view-home{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center;padding:0 0 48px}
 .hero-logo{width:min(65vw,270px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:contain;display:block;margin:0 auto 28px}
 h1{font-size:clamp(1.65rem,4.2vw,2.2rem);line-height:1.2;letter-spacing:-.035em;font-weight:650;margin:0 0 22px}.view-home h1{margin:0 0 10px;font-size:clamp(2rem,5vw,2.65rem)}p{margin:0;color:var(--muted);line-height:1.6}.tagline{font-size:clamp(1rem,3vw,1.1rem);letter-spacing:.01em}
 .home-intro{width:100%;max-width:600px;margin:0 auto 24px}.home-intro h2{font-size:clamp(1.15rem,3.5vw,1.4rem);font-weight:600;margin:0 0 12px;color:var(--accent)}.home-service-summaries{display:grid;gap:14px;margin-top:24px}.home-service-summaries section{border-top:1px solid var(--line);padding-top:14px}.home-service-summaries h3{font-size:1.08rem;margin:0 0 5px;color:var(--ink)}
@@ -45,7 +45,7 @@ footer{border-top:1px solid var(--line);width:100%;padding:18px 16px 20px;text-a
 .service-page .intro + section{margin-top:22px}
 .service-page h2{margin:0 0 8px;font-size:1.25rem;line-height:1.3}
 .service-page section p+p{margin-top:8px}
-.service-page .next-step{margin-top:18px}.case-study h3{font-size:1.08rem;margin:24px 0 6px;color:var(--ink)}.case-study ul{color:var(--muted);padding-left:20px;margin:8px 0 0;line-height:1.6}.case-study li+li{margin-top:5px}.network-result{display:grid;gap:4px;margin:20px 0 0;padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}.network-result strong{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.2;color:var(--accent)}.network-result span{color:var(--muted);font-size:.9rem}.case-study .case-note{margin-top:16px;font-size:.84rem}.service-page .platform-section-heading{margin:24px 0 14px;font-size:1.25rem}.service-heading-link{color:var(--ink);text-decoration:underline;text-underline-offset:4px}.service-heading-link:hover{color:var(--accent)}
+.service-page .next-step{margin-top:18px}.support-page{flex:0 0 auto;padding-bottom:16px}.support-page .next-step{margin-top:10px}.case-study h3{font-size:1.08rem;margin:24px 0 6px;color:var(--ink)}.case-study ul{color:var(--muted);padding-left:20px;margin:8px 0 0;line-height:1.6}.case-study li+li{margin-top:5px}.network-result{display:grid;gap:4px;margin:20px 0 0;padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}.network-result strong{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.2;color:var(--accent)}.network-result span{color:var(--muted);font-size:.9rem}.case-study .case-note{margin-top:16px;font-size:.84rem}.service-page .platform-section-heading{margin:24px 0 14px;font-size:1.25rem}.service-heading-link{color:var(--ink);text-decoration:underline;text-underline-offset:4px}.service-heading-link:hover{color:var(--accent)}
 .project-example{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;border-top:1px solid var(--line);padding-top:18px;margin-top:22px}.project-preview{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;max-width:430px;width:100%;background:var(--bg)}.project-preview img{display:block;width:100%;height:auto;aspect-ratio:430/450;object-fit:cover;object-position:top}.project-details{min-width:0}.project-label{font-size:.82rem;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}.project-details h3{margin:5px 0 8px;font-size:1.12rem}.project-details .launch-link{margin-top:7px}@media(min-width:650px){.project-example{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}
 </style>
 </head>
@@ -59,7 +59,7 @@ footer{border-top:1px solid var(--line);width:100%;padding:18px 16px 20px;text-a
 <a href="/#contact" data-page="contact">Contact<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></a>
 </nav>
 </header>
-${isSupportPage ? `<main id="content" class="service-page">
+${isSupportPage ? `<main id="content" class="service-page support-page">
   <h1 id="technology-support-heading">Technology Support</h1>
   <p class="intro">Practical computer, networking, and technology solutions for homes and businesses.</p>
   <section class="panel case-study" aria-labelledby="network-project-heading">
