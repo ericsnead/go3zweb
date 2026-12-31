@@ -148,6 +148,7 @@ ${isSupportPage ? `<main id="content" class="service-page">
 <label>How can we help?<textarea name="message" rows="5" maxlength="5000" required></textarea></label>
 <input type="text" name="_gotcha" hidden tabindex="-1" autocomplete="off" aria-hidden="true">
 <p class="form-note">Your message is sent privately through Formspree. Please do not include passwords or other sensitive information.</p>
+<div id="contact-verification" aria-label="Human verification"></div>
 <button class="contact-action" type="submit">Send message</button>
 </form>
 <div class="contact-actions"><a class="contact-action" href="tel:+12565855689">Call</a><a class="contact-action" href="sms:+12565855689">Text</a><a class="contact-action" href="https://www.facebook.com/share/196tKJN3XB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook<span class="sr-only"> (opens in a new tab)</span></a></div></div>
@@ -167,6 +168,32 @@ function setMenu(open, returnFocus = false) {
   if (returnFocus) toggle.focus();
 }
 
+let turnstileLoading = false;
+let turnstileWidget = null;
+function initContactVerification() {
+  const host = document.getElementById("contact-verification");
+  if (!host || turnstileWidget !== null || turnstileLoading) return;
+  const render = () => {
+    try {
+      turnstileWidget = window.turnstile.render(host, {
+        sitekey: "0x4AAAAAAHKjZdmlioVXNzs3", theme: "dark", size: "flexible"
+      });
+    } catch (_) { host.textContent = "Verification could not load. Refresh this page to try again."; }
+    turnstileLoading = false;
+  };
+  if (window.turnstile) { render(); return; }
+  turnstileLoading = true;
+  const script = document.createElement("script");
+  script.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+  script.async = true;
+  script.addEventListener("load", render, { once: true });
+  script.addEventListener("error", () => {
+    turnstileLoading = false;
+    host.textContent = "Verification could not load. Refresh this page to try again.";
+  }, { once: true });
+  document.head.appendChild(script);
+}
+
 function showSection(moveFocus = false) {
   const requested = location.hash.slice(1);
   if (requested === "platforms" || requested === "software-solutions") {
@@ -179,6 +206,7 @@ function showSection(moveFocus = false) {
   }
   const active = views.find(view => view.id === requested) ?? views[0];
   views.forEach(view => { view.hidden = view !== active; });
+  if (active.id === "contact") initContactVerification();
   links.forEach(link => {
     if (link.dataset.page === active.id) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
