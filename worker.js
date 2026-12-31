@@ -267,6 +267,16 @@ export default {
   async fetch(request) {
     if (request.method !== "GET" && request.method !== "HEAD") return new Response("Method not allowed", { status: 405, headers: { Allow: "GET, HEAD" } });
     const url = new URL(request.url);
+    const publicPaths = ["/", "/technology-services/", "/website-development/", "/software-solutions/", "/technology-support/"];
+    const siteOrigin = "https://go3z.com";
+    const respond = (body, type, status = 200) => new Response(request.method === "HEAD" ? null : body, { status, headers: { "Content-Type": type, "X-Content-Type-Options": "nosniff" } });
+    if (url.pathname === "/robots.txt") {
+      return respond(`User-agent: *\nAllow: /\nSitemap: ${siteOrigin}/sitemap.xml\n`, "text/plain; charset=utf-8");
+    }
+    if (url.pathname === "/sitemap.xml") {
+      const entries = publicPaths.map(path => `<url><loc>${siteOrigin}${path}</loc></url>`).join("\n");
+      return respond(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries}\n</urlset>\n`, "application/xml; charset=utf-8");
+    }
     if (url.pathname === "/technology-services") {
       url.pathname = "/technology-services/";
       return Response.redirect(url, 308);
@@ -282,6 +292,9 @@ export default {
     if (url.pathname === "/technology-support") {
       url.pathname = "/technology-support/";
       return Response.redirect(url, 308);
+    }
+    if (!publicPaths.includes(url.pathname)) {
+      return respond('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found | 3Z Services</title><style>body{background:#0B1018;color:#F4F7FB;font:16px system-ui,sans-serif;padding:2rem}a{color:#59A5EF}</style></head><body><h1>Page not found</h1><p>The page you requested does not exist.</p><p><a href="/">Return to 3Z Services</a></p></body></html>', "text/html; charset=utf-8", 404);
     }
     const isSupportPage = url.pathname === "/technology-support/";
     const isWebsitePage = url.pathname === "/website-development/";
