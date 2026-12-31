@@ -95,7 +95,7 @@ ${isServicesPage ? `<main id="content" class="service-page">
 <p>Providing website development, custom software solutions, and technology support for individuals and businesses in Huntsville, Alabama, and beyond.</p>
 <div class="home-service-summaries">
 <section><h3>Website Development</h3><p>Modern, mobile-friendly websites built around your needs.</p></section>
-<section><h3>Software Solutions</h3><p>Custom applications designed to solve real-world problems.</p></section>
+<section><h3>Software Solutions</h3><p>Custom applications and local and cloud-based AI solutions designed to solve real-world problems.</p></section>
 <section><h3>Technology Support</h3><p>Practical computer, networking, and technology solutions for homes and businesses.</p></section>
 </div>
 </div>
