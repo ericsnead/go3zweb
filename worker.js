@@ -179,7 +179,7 @@ ${isPrivacyPage ? `<main id="content" class="service-page privacy-page">
 <li>Previously earned CompTIA A+, Microsoft MCP, and Dell DCSE certifications</li>
 </ul>
 <p>Today, 3Z Services brings that experience together with modern software development, website design, AI solutions, and technology support.</p>
-<p>Serving North Alabama, South Central Tennessee, and remote clients.</p>
+<p>Serving Huntsville, North Alabama, South Central Tennessee, and remote clients.</p>
 </section>
 <div class="home-service-summaries">
 <section><h3>Website Development</h3><p>Modern, mobile-friendly websites built around your needs.</p></section>
