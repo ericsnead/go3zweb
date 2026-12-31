@@ -128,7 +128,7 @@ ${isSupportPage ? `<main id="content" class="service-page">
 <img class="hero-logo" src="${brandLogo}" alt="3Z globe logo">
 <h1 id="home-heading" tabindex="-1">3Z Services</h1>
 <div class="home-intro">
-<h2>Manifesting Foundation</h2>
+<h2>Many Paths, One Foundation</h2>
 <p>Providing website development, custom software solutions, and technology support for individuals and businesses in Huntsville, Alabama, and beyond.</p>
 <div class="home-service-summaries">
 <section><h3>Website Development</h3><p>Modern, mobile-friendly websites built around your needs.</p></section>
@@ -136,7 +136,6 @@ ${isSupportPage ? `<main id="content" class="service-page">
 <section><h3>Technology Support</h3><p>Practical computer, networking, and technology solutions for homes and businesses.</p></section>
 </div>
 </div>
-<p class="tagline">Many Paths, One Foundation</p>
 </section>
 <section id="contact" class="view" aria-labelledby="contact-heading" hidden>
 <h1 id="contact-heading" tabindex="-1">Contact 3Z</h1>
