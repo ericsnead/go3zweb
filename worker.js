@@ -136,7 +136,7 @@ ${isPrivacyPage ? `<main id="content" class="service-page privacy-page">
   <p class="next-step"><a class="launch-link" href="/technology-services/#website-development">Back to Technology Services</a></p>
 </main>` : isServicesPage ? `<main id="content" class="service-page">
   <h1 id="services-heading">Technology Services</h1>
-  <p class="intro">3Z Services helps businesses in Huntsville and North Alabama build websites, solve software needs, and get technology support.</p>
+  <p class="intro">3Z Services helps residential and business clients in Huntsville, North Alabama, and South Central Tennessee build websites, solve software challenges, and get technology support.</p>
 
   <section id="website-development" class="panel" aria-labelledby="development-heading">
     <h2 id="development-heading"><a class="service-heading-link" href="/website-development/">Website Development</a></h2>
