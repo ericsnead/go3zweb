@@ -176,7 +176,7 @@ function initContactVerification() {
   const render = () => {
     try {
       turnstileWidget = window.turnstile.render(host, {
-        sitekey: "0x4AAAAAAHKjZdmlioVXNzs3", theme: "dark", size: "flexible"
+        sitekey: "0x4AAAAAAHKjZdmlioVXNzs3", theme: "dark", size: host.clientWidth < 300 ? "compact" : "flexible", appearance: "interaction-only"
       });
     } catch (_) { host.textContent = "Verification could not load. Refresh this page to try again."; }
     turnstileLoading = false;
