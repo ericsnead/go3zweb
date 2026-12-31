@@ -19,7 +19,10 @@ ${isSupportPage ? `<title>Technology Support in Huntsville, AL | 3Z Services</ti
 <meta name="description" content="See a recent residential Ethernet network installation by 3Z Services, serving Huntsville and beyond.">` : isSoftwarePage ? `<title>Software Solutions in Huntsville, AL | 3Z Services</title>
 <meta name="description" content="Custom applications and local and cloud-based AI solutions, plus platforms from 3Z Services.">` : isWebsitePage ? `<title>Website Development in Huntsville, AL | 3Z Services</title>
 <meta name="description" content="Explore websites built by 3Z Services, including mobile-friendly portfolios and family galleries.">` : isServicesPage ? `<title>Technology Services in Huntsville, AL | 3Z Services</title>
-<meta name="description" content="Explore website development, software solutions, and technology support from 3Z Services in Huntsville and North Alabama.">` : "<title>3Z Services</title>"}
+<meta name="description" content="Explore website development, software solutions, and technology support from 3Z Services in Huntsville and North Alabama.">` : `<title>3Z Services | Website Development, Software &amp; IT Support</title>
+<meta name="description" content="Website development, custom software, AI solutions, and technology support for North Alabama, South Central Tennessee, and remote clients.">`}
+<link rel="canonical" href="https://go3z.com${isSupportPage ? "/technology-support/" : isSoftwarePage ? "/software-solutions/" : isWebsitePage ? "/website-development/" : isServicesPage ? "/technology-services/" : "/"}">
+${!isServicesPage ? `<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"3Z Services","url":"https://go3z.com/","description":"Website development, custom software, AI solutions, and technology support."}</script>` : ""}
 <style>
 :root{color-scheme:dark;--bg:#0B1018;--panel:#182230;--selected:#273E57;--accent:#59A5EF;--ink:#F4F7FB;--muted:#B8C9DC;--line:#304154}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100dvh;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;flex-direction:column;line-height:1.5}
