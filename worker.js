@@ -58,7 +58,7 @@ main:has(.view-home:not([hidden])){padding-top:0;padding-bottom:12px;flex:0 0 au
 .view{width:100%}.view-home{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:flex-start;padding:0}
 .hero-logo{width:min(65vw,270px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:contain;display:block;margin:0 auto 28px}
 h1{font-size:clamp(1.65rem,4.2vw,2.2rem);line-height:1.2;letter-spacing:-.035em;font-weight:650;margin:0 0 22px}.view-home h1{margin:0 0 10px;font-size:clamp(2rem,5vw,2.65rem)}p{margin:0;color:var(--muted);line-height:1.6}.tagline{font-size:clamp(1rem,3vw,1.1rem);letter-spacing:.01em}
-.home-intro{width:100%;max-width:600px;margin:0 auto 8px}.home-intro h2{font-size:clamp(1.15rem,3.5vw,1.4rem);font-weight:600;margin:0 0 12px;color:var(--accent)}.home-service-summaries{display:grid;gap:14px;margin-top:24px}.home-service-summaries section{border-top:1px solid var(--line);padding-top:14px}.home-service-summaries h3{font-size:1.08rem;margin:0 0 5px;color:var(--ink)}
+.home-intro{width:100%;max-width:600px;margin:0 auto 8px}.home-intro h2{font-size:clamp(1.15rem,3.5vw,1.4rem);font-weight:600;margin:0 0 12px;color:var(--accent)}.home-service-summaries{display:grid;gap:14px;margin-top:24px}.home-service-summaries section{border-top:1px solid var(--line);padding-top:14px}.home-service-summaries h3{font-size:1.08rem;margin:0 0 5px;color:var(--ink)}.home-service-link{display:block;text-decoration:none;color:inherit}.home-service-link h3{color:var(--accent);text-decoration:underline;text-underline-offset:3px}.home-service-link:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:5px}
 .home-banner{position:relative;width:100%;max-width:600px;min-height:180px;display:flex;flex-direction:column;justify-content:center;align-items:center;border-radius:14px;overflow:hidden;padding:24px 14px;background:linear-gradient(180deg,rgba(8,18,32,.62),rgba(7,15,25,.7)),var(--cover) center 56%/cover no-repeat;text-shadow:0 2px 7px #000}.banner-mark{position:absolute;top:9px;left:10px;width:42px;height:42px;border-radius:50%;object-fit:contain;opacity:.48;pointer-events:none}.home-banner h2{font-size:clamp(1.15rem,3.5vw,1.4rem);font-weight:600;margin:0;color:#92CBFF}@media(min-width:760px){.home-banner{min-height:218px}}
 .home-experience{text-align:left;margin:20px 0 0}.home-experience h3{font-size:1.25rem;line-height:1.3;margin:0 0 14px;color:var(--ink)}.home-experience h4{font-size:1rem;margin:18px 0 8px;color:var(--ink)}.home-experience p+p{margin-top:12px}.home-experience ul{margin:0 0 16px;padding-left:22px;color:var(--muted);line-height:1.6}.home-experience li+li{margin-top:5px}.experience-link{color:var(--accent);text-underline-offset:3px}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:8px 18px}
@@ -195,9 +195,9 @@ ${isPayrollPage ? `<main id="content" class="service-page">
 </div>
 <div class="home-intro">
 <div class="home-service-summaries">
-<section><h3>Website Development</h3><p>Modern, mobile-friendly websites built around your needs.</p></section>
-<section><h3>Software Solutions</h3><p>Custom applications and local and cloud-based AI solutions designed to solve real-world problems.</p></section>
-<section><h3>Technology Support</h3><p>Practical computer, networking, and technology solutions for homes and businesses.</p></section>
+<section><a class="home-service-link" href="/website-development/"><h3>Website Development</h3><p>Modern, mobile-friendly websites built around your needs.</p></a></section>
+<section><a class="home-service-link" href="/software-solutions/"><h3>Software Solutions</h3><p>Custom applications and local and cloud-based AI solutions designed to solve real-world problems.</p></a></section>
+<section><a class="home-service-link" href="/technology-support/"><h3>Technology Support</h3><p>Practical computer, networking, and technology solutions for homes and businesses.</p></a></section>
 </div>
 <section class="home-experience" aria-labelledby="experience-heading">
 <h3 id="experience-heading">Experience Behind 3Z Services</h3>
@@ -206,7 +206,7 @@ ${isPayrollPage ? `<main id="content" class="service-page">
 <h4>Our professional background includes:</h4>
 <ul>
 <li>Residential and commercial computer support</li>
-<li>Enterprise desktop support and hardware deployments</li>
+<li>Enterprise desktop, laptop, and server support and hardware deployments</li>
 <li>Dell warranty field service through Unisys</li>
 <li>Network infrastructure and structured cabling</li>
 <li>Nationwide technical service coordination</li>
