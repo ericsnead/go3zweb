@@ -195,12 +195,12 @@ ${isPayrollPage ? `<main id="content" class="service-page">
 </div>
 <div class="home-intro">
 <p style="margin-top:16px">Websites, software, and technology support for Huntsville, North Alabama, South Central Tennessee, and remote clients.</p>
-<p style="margin-top:16px"><a class="contact-action" href="/#contact">Request a Quote</a></p>
 <div class="home-service-summaries">
 <section><a class="home-service-link" href="/website-development/"><h3>Website Development</h3><p>Modern, mobile-friendly websites built around your needs.</p></a></section>
 <section><a class="home-service-link" href="/software-solutions/"><h3>Software Solutions</h3><p>Custom applications and local and cloud-based AI solutions designed to solve real-world problems.</p></a></section>
 <section><a class="home-service-link" href="/technology-support/"><h3>Technology Support</h3><p>Practical computer, networking, and technology solutions for homes and businesses.</p></a></section>
 </div>
+<p style="margin-top:16px"><a class="contact-action" href="/#contact">Request a Quote</a></p>
 <section class="home-experience" aria-labelledby="experience-heading">
 <h3 id="experience-heading">Experience Behind 3Z Services</h3>
 <p>3Z Services is built on a foundation of hands-on technical experience and years of technology business ownership.</p>
