@@ -165,7 +165,6 @@ ${isPayrollPage ? `<main id="content" class="service-page">
 </main>` : isServicesPage ? `<main id="content" class="service-page">
   <h1 id="services-heading">Technology Services</h1>
   <p class="intro">3Z Services helps residential and business clients in Huntsville, North Alabama, and South Central Tennessee build websites, solve software challenges, and get technology support.</p>
-  <p class="next-step"><a class="contact-action" href="/#contact">Request a Quote</a></p>
 
   <section id="website-development" class="panel" aria-labelledby="development-heading">
     <h2 id="development-heading"><a class="service-heading-link" href="/website-development/">Website Development</a></h2>
@@ -186,6 +185,7 @@ ${isPayrollPage ? `<main id="content" class="service-page">
     <a class="launch-link" href="/technology-support/">See recent projects</a>
   </section>
 
+  <p class="next-step"><a class="contact-action" href="/#contact">Request a Quote</a></p>
 </main>` : `<main id="content">
 <section id="home" class="view view-home" aria-labelledby="home-heading">
 <div class="home-banner" style="--cover:url(${shareBanner})">
