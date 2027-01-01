@@ -165,6 +165,7 @@ ${isPayrollPage ? `<main id="content" class="service-page">
 </main>` : isServicesPage ? `<main id="content" class="service-page">
   <h1 id="services-heading">Technology Services</h1>
   <p class="intro">3Z Services helps residential and business clients in Huntsville, North Alabama, and South Central Tennessee build websites, solve software challenges, and get technology support.</p>
+  <p class="next-step"><a class="contact-action" href="/#contact">Request a Quote</a></p>
 
   <section id="website-development" class="panel" aria-labelledby="development-heading">
     <h2 id="development-heading"><a class="service-heading-link" href="/website-development/">Website Development</a></h2>
@@ -185,7 +186,6 @@ ${isPayrollPage ? `<main id="content" class="service-page">
     <a class="launch-link" href="/technology-support/">See recent projects</a>
   </section>
 
-  <p class="next-step">To discuss a project, choose Contact from the menu.</p>
 </main>` : `<main id="content">
 <section id="home" class="view view-home" aria-labelledby="home-heading">
 <div class="home-banner" style="--cover:url(${shareBanner})">
@@ -194,6 +194,7 @@ ${isPayrollPage ? `<main id="content" class="service-page">
 <h2>Many Paths, One Foundation</h2>
 </div>
 <div class="home-intro">
+<p style="margin-top:16px"><a class="contact-action" href="/#contact">Request a Quote</a></p>
 <div class="home-service-summaries">
 <section><a class="home-service-link" href="/website-development/"><h3>Website Development</h3><p>Modern, mobile-friendly websites built around your needs.</p></a></section>
 <section><a class="home-service-link" href="/software-solutions/"><h3>Software Solutions</h3><p>Custom applications and local and cloud-based AI solutions designed to solve real-world problems.</p></a></section>
